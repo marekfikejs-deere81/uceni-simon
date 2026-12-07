@@ -3,8 +3,8 @@
   Název:   Šimonova historie
   Předmět: — (přehled pro rodiče)
   Téma:    Úspěšnost v jednotlivých appkách, slabá místa, vývoj známek a kalendář procvičování
-  Datum:   2026-11-08
-  Verze:   1.6 (přidána appka Podmět a přísudek)
+  Datum:   2026-12-07
+  Verze:   1.7 (přidána appka Husitství a doba pohusitská)
   Pozn.:   Čte data z tohoto zařízení (localStorage) a, je-li v sync.js nastavená adresa, i z Google tabulky.
            Nová appka: doplň ji do pole APPS níže a v její funkci finish() zapisuj kolo do 'uceni-historie-v1'.
 -->
@@ -172,6 +172,9 @@ details[open] summary::before{transform:rotate(90deg)}
     { id:'podmet-a-prisudek', name:'Podmět a přísudek', subj:'Český jazyk', href:'cestina/podmet-a-prisudek.html', unit:'úloh',
       label: k => ({teorie:'Otázky a značky', prisudek:'Najdi přísudek', podmet:'Najdi podmět', dvojice:'Celá dvojice', vyzva:'Výzva'})[k] || k,
       order:['teorie','prisudek','podmet','dvojice','vyzva'] },
+    { id:'husitstvi', name:'Husitství a doba pohusitská', subj:'Vlastivěda', href:'vlastiveda/husitstvi.html', unit:'úloh',
+      label: k => ({pocatky:'Počátky husitství', hus:'Mistr Jan Hus', husite:'Husité a kalich', zizka:'Jan Žižka a Tábor', vypravy:'Křížové výpravy', zbrane:'Zbraně a vozová hradba', kultura:'Husitská kultura', konec:'Konec husitství a Lipany', pohusit:'Doba pohusitská', pocty:'Počítáme s letopočty', osa:'Časová osa'})[k] || k,
+      order:['pocatky','hus','husite','zizka','vypravy','zbrane','kultura','konec','pohusit','pocty','osa'] },
     { id:'jpz-cestina', name:'Přijímačky – čeština', subj:'Přijímačky na gympl', href:'prijimacky/jpz-cestina.html', unit:'úloh',
       label: k => JPZ_C[k] || k, order:["texty", "fakta", "poradi", "utvary", "iy", "lex", "koncovky", "chyby", "shoda", "mne", "carky", "vyznam", "citova", "pribuzna", "nadrazena", "spisovne", "prislovi", "hlasky", "veta", "zsd", "tvorvetu", "podmet2", "prima", "druhy", "podstatna", "slovesa", "pridavna", "zpusob", "literatura"] },
     { id:'jpz-matematika', name:'Přijímačky – matematika', subj:'Přijímačky na gympl', href:'prijimacky/jpz-matematika.html', unit:'úloh',

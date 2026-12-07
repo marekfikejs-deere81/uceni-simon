@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<!--
+  Název:   Husitství a doba pohusitská
+  Předmět: Vlastivěda
+  Téma:    Učebnice str. 41–44 (12. Husitství) a 46 (13. Doba pohusitská): počátky husitství, mistr Jan Hus,
+           husité a kalich, Jan Žižka a Tábor, křížové výpravy, zbraně a vozová hradba, husitská kultura,
+           konec husitství a Lipany, Ladislav Pohrobek a Jiří z Poděbrad; počítání s letopočty; časová osa
+  Datum:   2026-12-07
+  Verze:   1.0
+-->
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Husitství</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: jeden sloupec jako list ze sešitu na čtverečkovaném papíře; modré pero, červená tužka paní učitelky */
+:root{
+  --paper:#f7f9fd; --grid:#dfe8f5; --card:#ffffff; --card2:#f1f5fb; --line:#cfdbec;
+  --ink:#1d3a8f; --text:#1b2540; --muted:#5a6884;
+  --red:#cc2f27; --red-soft:#fbe1df; --green:#17804a; --green-soft:#d9f1e3;
+  --amber:#a8650a; --amber-soft:#fcecd0; --on-ink:#ffffff;
+  --f-display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0e1526; --grid:#18233b; --card:#151f37; --card2:#1c2843; --line:#2b3b5e;
+  --ink:#9dc0ff; --text:#e4ebf7; --muted:#97a6c2;
+  --red:#ff7f73; --red-soft:#4a2228; --green:#62d494; --green-soft:#183d2c;
+  --amber:#f2b552; --amber-soft:#43341a; --on-ink:#0e1526; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#0e1526; --grid:#18233b; --card:#151f37; --card2:#1c2843; --line:#2b3b5e;
+  --ink:#9dc0ff; --text:#e4ebf7; --muted:#97a6c2;
+  --red:#ff7f73; --red-soft:#4a2228; --green:#62d494; --green-soft:#183d2c;
+  --amber:#f2b552; --amber-soft:#43341a; --on-ink:#0e1526; color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+  margin:0;
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px;
+  color:var(--text); font-family:var(--f-body); font-size:17px; line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:14px 40px;
+  -webkit-tap-highlight-color:transparent;
+}
+.wrap{max-width:580px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+a.back{color:var(--ink);font-weight:700;text-decoration:none;font-size:15px;padding:10px 0;min-height:44px;display:flex;align-items:center}
+a.back:hover{text-decoration:underline}
+.theme{min-width:44px;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--text);font-size:20px;cursor:pointer}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-family:var(--f-display);font-weight:800;color:var(--ink);font-size:clamp(30px,8.5vw,42px);line-height:1;margin:0;text-wrap:balance}
+h1 small{display:block;font-family:var(--f-body);font-size:14px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.stats{display:flex;gap:8px}
+.pill{display:flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:800;font-variant-numeric:tabular-nums;font-size:15px}
+.pill .ic{color:var(--amber);font-size:18px}
+.pill .lbl{color:var(--muted);font-weight:600}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px;position:relative}
+.sheet{padding-left:40px}
+.sheet::before{content:"";position:absolute;top:0;bottom:0;left:24px;border-left:2px solid var(--red);opacity:.55}
+h2{font-family:var(--f-display);font-size:22px;font-weight:700;color:var(--ink);margin:0 0 10px;text-wrap:balance}
+.label{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.note{color:var(--muted);font-size:15px;margin:6px 0 0}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px;background:var(--card2);border:2px solid var(--line);border-radius:14px;padding:4px}
+.seg button{min-height:48px;border:0;border-radius:10px;background:transparent;color:var(--text);font:inherit;font-weight:700;cursor:pointer;padding:4px 6px;line-height:1.2}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink)}
+.tabs{position:sticky;top:6px;z-index:5;background:var(--card);box-shadow:0 2px 0 var(--line)}
+.row-actions{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.link{background:none;border:0;color:var(--ink);font:inherit;font-weight:700;padding:10px 4px;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;width:100%;min-height:58px;border-radius:14px;border:2px solid var(--ink);background:var(--ink);color:var(--on-ink);font-family:var(--f-display);font-size:22px;font-weight:700;cursor:pointer;padding:6px 12px}
+.btn.ghost{background:var(--card);color:var(--ink)}
+.btn.small{min-height:48px;font-size:19px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.stack{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--line);background:transparent}
+.dot.ok{background:var(--green);border-color:var(--green)}
+.dot.miss{background:var(--red-soft);border-color:var(--red)}
+.dot.now{border-color:var(--ink);transform:scale(1.25)}
+.fb{min-height:3em;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:17px;padding:6px 4px;max-width:40ch;margin:0 auto}
+.fb .head{font-family:var(--f-display);font-size:25px;line-height:1.1}
+.fb.good .head{color:var(--green)}
+.fb.hint{color:var(--amber)}
+.fb.reveal .head{color:var(--red)}
+.fb .why{color:var(--text);font-weight:600;font-size:16px;margin-top:4px}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pad button{min-height:58px;border-radius:14px;border:2px solid var(--line);background:var(--card2);color:var(--text);font-family:var(--f-display);font-size:28px;font-weight:700;cursor:pointer;touch-action:manipulation}
+.pad button:active{transform:scale(.96)}
+.pad .ok{background:var(--ink);border-color:var(--ink);color:var(--on-ink);font-size:22px}
+.pad .del{font-size:22px;color:var(--muted)}
+.numbox{font-family:var(--f-display);font-size:40px;font-weight:800;color:var(--ink);text-align:center;min-height:62px;border-bottom:3px dashed var(--ink);max-width:220px;margin:4px auto 12px;font-variant-numeric:tabular-nums}
+.numbox.done{border-bottom-style:solid;border-color:var(--green);color:var(--green)}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+.result{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.grade{font-family:var(--f-display);font-weight:800;color:var(--red);font-size:92px;line-height:1;width:150px;height:150px;border:5px solid var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;transform:rotate(-8deg);margin:8px 0 10px;padding-top:12px}
+.gword{font-family:var(--f-display);font-size:30px;font-weight:700;color:var(--red);margin:0}
+.sum{color:var(--muted);font-weight:600;margin:0}
+.misses{display:flex;flex-direction:column;gap:8px;margin-top:10px;text-align:left}
+.misses span{background:var(--red-soft);color:var(--text);border-radius:10px;padding:8px 12px;font-weight:700;font-size:15px}
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(0,10em) 1fr 3.2em;gap:10px;align-items:center;font-size:15px}
+.bar .nm{font-weight:700;min-width:0;overflow-wrap:anywhere}
+.bar .tr{height:12px;border-radius:6px;background:var(--card2);border:1px solid var(--line);overflow:hidden}
+.bar .fl{height:100%;border-radius:6px;background:var(--green)}
+.bar .fl.mid{background:var(--amber)}
+.bar .fl.low{background:var(--red)}
+.bar .pc{color:var(--muted);font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.reset{margin-top:12px;color:var(--red)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.dot.now{transform:none}}
+
+.question{font-size:clamp(20px,5.4vw,25px);font-weight:700;text-align:center;line-height:1.4;margin:14px 0 6px;text-wrap:balance}
+.ask{text-align:center;color:var(--muted);font-weight:700;margin:2px 0 0}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.tag.star{color:var(--amber);border-color:var(--amber)}
+.tags{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.opts{display:grid;gap:8px}
+.opts.g2{grid-template-columns:repeat(2,1fr)}
+.opts.g1{grid-template-columns:1fr}
+.opt{min-height:54px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--text);font:inherit;font-weight:700;font-size:18px;cursor:pointer;touch-action:manipulation;text-align:center;overflow-wrap:break-word}
+.opts.g1 .opt{text-align:left}
+.opt.good{border-color:var(--green);background:var(--green-soft)}
+.opt.bad{border-color:var(--red);background:var(--red-soft)}
+.opt:active{transform:scale(.98)}
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.tchip{min-height:52px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:700;font-size:15px;cursor:pointer;padding:6px 10px;text-align:left;line-height:1.2}
+.tchip[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--on-ink)}
+
+/* učení */
+details.chap{border:2px solid var(--line);border-radius:14px;margin-top:10px;background:var(--card)}
+details.chap>summary{cursor:pointer;min-height:56px;display:flex;align-items:center;gap:10px;padding:8px 14px;font-family:var(--f-display);font-size:20px;font-weight:700;color:var(--ink);list-style:none}
+details.chap>summary::-webkit-details-marker{display:none}
+details.chap>summary .num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--card2);border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:16px}
+details.chap>summary .ok{margin-left:auto;color:var(--green);font-size:15px;font-family:var(--f-body);font-weight:800}
+details.chap[open]>summary{border-bottom:1px dashed var(--line)}
+.chapbody{padding:10px 16px 16px}
+.chapbody ul{margin:0 0 10px;padding-left:20px}
+.chapbody li{margin:4px 0}
+.chapbody b{color:var(--red)}
+.box{border-radius:12px;padding:10px 14px;margin:10px 0;font-size:16px}
+.box h3{margin:0 0 4px;font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.box ul{margin:0;padding-left:18px}
+.box.fact{background:var(--amber-soft)}
+.box.fact h3{color:var(--amber)}
+.box.legend{background:var(--card2);border:2px dashed var(--line)}
+.box.legend h3{color:var(--ink)}
+.box.word{background:var(--red-soft)}
+.box.word h3{color:var(--red)}
+.box.check{background:var(--green-soft)}
+.box.check h3{color:var(--green)}
+.reveal-q{display:flex;flex-direction:column;gap:6px}
+.reveal-q button{text-align:left;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:700;font-size:15px;padding:8px 12px;cursor:pointer}
+.reveal-q button .a{display:none;color:var(--green);font-weight:800}
+.reveal-q button.open .a{display:block}
+.glossary{display:grid;gap:6px}
+.glossary div{background:var(--card2);border-radius:10px;padding:8px 12px;font-size:16px}
+.glossary b{color:var(--ink)}
+
+/* časová osa */
+.ev{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.ev button{min-height:56px;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--text);font:inherit;font-weight:700;font-size:17px;padding:8px 12px;text-align:left;cursor:pointer;touch-action:manipulation}
+.ev button.bad{border-color:var(--red);background:var(--red-soft)}
+.line{position:relative;margin:10px 0 0;padding-left:26px;display:flex;flex-direction:column;gap:8px;min-height:20px}
+.line::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;border-left:3px solid var(--ink);opacity:.5}
+.line div{position:relative;background:var(--green-soft);border-radius:10px;padding:6px 10px;font-weight:700;font-size:16px}
+.line div::before{content:"";position:absolute;left:-23px;top:13px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.line div .y{font-family:var(--f-display);color:var(--ink);font-size:19px;margin-right:6px}
+.line div .y.q{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back" href="../index.html">← Zpět na rozcestník</a>
+    <button type="button" class="theme" id="btnTheme" title="Světlý / tmavý režim" aria-label="Přepnout světlý a tmavý režim">🌓</button>
+  </div>
+  <header>
+    <h1><small>Vlastivěda · 4. třída</small>Husitství</h1>
+    <div class="stats">
+      <div class="pill" title="Hvězdičky za správné odpovědi napoprvé"><span class="ic">★</span><span id="stStars">0</span></div>
+      <div class="pill" title="Nejdelší série správných odpovědí"><span class="lbl">rekord</span><span id="stBest">0</span></div>
+    </div>
+  </header>
+
+  <div class="seg tabs" id="tabs">
+    <button type="button" data-v="vLearn">📖 Učení</button>
+    <button type="button" data-v="vSetup">✏️ Procvičování</button>
+    <button type="button" data-v="vOsaSetup">⏳ Časová osa</button>
+  </div>
+
+  <!-- ===== UČENÍ ===== -->
+  <section id="vLearn" class="card sheet">
+    <h2>Čteme a učíme se</h2>
+    <p class="note" style="margin-top:0">Učebnice str. 41–44 a 46. Otevři kapitolu, přečti si zápis, na konci si vyzkoušej otázky a klepni na „Mám přečteno“.</p>
+    <div id="chapters"></div>
+  </section>
+
+  <!-- ===== PROCVIČOVÁNÍ ===== -->
+  <section id="vSetup" class="card sheet" hidden>
+    <h2>Co dnes procvičíme?</h2>
+    <div class="label">Okruhy</div>
+    <div class="topics" id="topics"></div>
+    <div class="row-actions">
+      <button type="button" class="link" id="allTopics">Vybrat všechny</button>
+    </div>
+    <div class="label">Obtížnost</div>
+    <div class="seg" id="lvl">
+      <button type="button" data-l="1">Základní</button>
+      <button type="button" data-l="2">I s výzvami ⭐</button>
+    </div>
+    <p class="note">Kolo má 15 úloh. Když se spleteš, dostaneš nápovědu. Po každé odpovědi si přečti vysvětlení.</p>
+    <div class="stack">
+      <button type="button" class="btn" id="btnStart">Začít kolo</button>
+    </div>
+  </section>
+
+  <section id="vGame" class="card sheet" hidden>
+    <div class="top">
+      <div class="dots" id="dots"></div>
+      <button type="button" class="link" id="btnQuit">Ukončit</button>
+    </div>
+    <div class="tags" id="tags"></div>
+    <div class="question" id="question" aria-live="polite"></div>
+    <p class="ask" id="ask"></p>
+    <div class="fb" id="fb" aria-live="polite"></div>
+    <div class="opts" id="opts"></div>
+    <div id="numArea" hidden>
+      <div class="numbox" id="numbox"></div>
+      <div class="pad" id="pad"></div>
+    </div>
+    <div class="stack" id="nextWrap" hidden>
+      <button type="button" class="btn" id="btnNext">Další →</button>
+    </div>
+  </section>
+
+  <section id="vResult" class="card" hidden>
+    <div class="result">
+      <div class="grade" id="rGrade">1</div>
+      <p class="gword" id="rWord">výborně</p>
+      <p class="sum" id="rSum"></p>
+      <div id="rMissBox" hidden>
+        <div class="label" style="margin-top:14px">Tohle si ještě zopakuj</div>
+        <div class="misses" id="rMiss"></div>
+      </div>
+    </div>
+    <div class="stack">
+      <button type="button" class="btn" id="btnAgain">Další kolo</button>
+      <button type="button" class="btn ghost" id="btnBack">Zpět</button>
+    </div>
+  </section>
+
+  <!-- ===== ČASOVÁ OSA ===== -->
+  <section id="vOsaSetup" class="card sheet" hidden>
+    <h2>Časová osa</h2>
+    <p class="note" style="margin-top:0">Seřaď události od nejstarší po nejnovější. Klepni nejdřív na tu, která se stala jako první. Kolo má 5 os po 5 událostech.</p>
+    <div class="label">Obtížnost</div>
+    <div class="seg" id="lvlOsa">
+      <button type="button" data-l="1">Základní</button>
+      <button type="button" data-l="2">Těžší ⭐</button>
+    </div>
+    <p class="note">U těžší se mohou potkat události jen pár let od sebe.</p>
+    <div class="stack">
+      <button type="button" class="btn" id="btnOsa">Začít osu</button>
+    </div>
+  </section>
+
+  <section id="vOsa" class="card sheet" hidden>
+    <div class="top">
+      <div class="dots" id="osaDots"></div>
+      <button type="button" class="link" id="btnOsaQuit">Ukončit</button>
+    </div>
+    <p class="ask" id="osaAsk">Která událost byla nejdřív?</p>
+    <div class="line" id="osaLine"></div>
+    <div class="fb" id="osaFb" aria-live="polite"></div>
+    <div class="ev" id="osaEv"></div>
+    <div class="stack" id="osaNextWrap" hidden>
+      <button type="button" class="btn" id="btnOsaNext">Další osa →</button>
+    </div>
+  </section>
+
+  <section id="vStats" class="card">
+    <h2>Jak mi to jde</h2>
+    <div class="bars" id="bars"></div>
+    <button type="button" class="link reset" id="btnReset"></button>
+  </section>
+</div>
+<script src="../sync.js"></script>
+<script>
+(function(){
+  /* ---------- společné pomocné funkce ---------- */
+  const $ = id => document.getElementById(id);
+  const rnd = n => Math.floor(Math.random()*n);
+  const shuffle = a => { for (let i=a.length-1;i>0;i--){ const j=rnd(i+1); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+  const PRAISE = ['Správně!','Výborně!','Paráda!','Přesně tak!','Super!','Bezva!'];
+  const GRADE_WORD = ['', 'výborně', 'chvalitebně', 'dobře', 'dostatečně', 'nedostatečně'];
+  function gradeOf(errors, total){
+    const r = total ? errors/total : 0;
+    return r<=0.1 ? 1 : r<=0.25 ? 2 : r<=0.5 ? 3 : r<=0.75 ? 4 : 5;
+  }
+  function shake(el){ el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); }
+  function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text!=null) e.textContent = text; return e; }
+  function setFb(box, head, why, cls){
+    box.innerHTML = ''; box.className = 'fb ' + (cls||'');
+    if (head) box.appendChild(el('div','head',head));
+    if (why) box.appendChild(el('div','why',why));
+  }
+  function renderDots(box, marks, total, now){
+    box.innerHTML = '';
+    for (let i=0;i<total;i++) box.appendChild(el('span', 'dot' + (marks[i]==='ok'?' ok':marks[i]==='miss'?' miss':'') + (i===now?' now':'')));
+  }
+  function armReset(btn, label, onConfirm){
+    let armed = null;
+    btn.textContent = label;
+    btn.onclick = () => {
+      if (!armed){
+        btn.textContent = 'Opravdu smazat celý průběh? Klepni znovu.';
+        armed = setTimeout(() => { armed = null; btn.textContent = label; }, 4000);
+        return;
+      }
+      clearTimeout(armed); armed = null; btn.textContent = label; onConfirm();
+    };
+  }
+
+  /* ---------- režim světlý / tmavý ---------- */
+  const THEME_KEY = 'uceni-tema-v1';
+  function applyTheme(t){ if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme'); }
+  try { applyTheme(localStorage.getItem(THEME_KEY)); } catch(e) {}
+  $('btnTheme').onclick = () => {
+    const dark = document.documentElement.getAttribute('data-theme')==='dark' ||
+      (!document.documentElement.getAttribute('data-theme') && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    const t = dark ? 'light' : 'dark'; applyTheme(t);
+    try { localStorage.setItem(THEME_KEY, t); } catch(e) {}
+  };
+
+  /* ================================================================
+     OBSAH – úlohy
+     Řádek: otázka | správná;špatná;špatná | nápověda | vysvětlení | * (= výzva ⭐)
+     Číselná úloha: místo možností #výsledek. Možnosti „pravda;nepravda“ se nemíchají.
+     ================================================================ */
+  const T = {
+    pocatky: { name:'Počátky husitství', raw:[
+      'Na přelomu kterých století vzrůstala nespokojenost lidí s církví?|14. a 15. století;12. a 13. století;16. a 17. století|Je to doba kolem roku 1400.|Na přelomu 14. a 15. století, tedy kolem roku 1400, byli lidé nespokojení s chováním církve.',
+      'Co vyvolávalo u lidí největší odpor?|prodávání odpustků;stavění kostelů;vybírání mýtného na mostech|Církev to za peníze „prodávala“.|Největší odpor vyvolávalo prodávání odpustků.',
+      'Co byly odpustky?|listiny od církve, které za peníze slibovaly odpuštění hříchů;daň z polí a dobytka;vstupenky do Betlémské kaple|Souvisí to s hříchy a s penězi.|Odpustky prodávala církev. Kdo je koupil, tomu měly být odpuštěny hříchy. To se lidem nelíbilo.',
+      'Jak se chovali mnozí kněží?|žili v přepychu a hromadili majetek;žili v chudobě a pomáhali chudým;pracovali na poli jako sedláci|Proto byli lidé nespokojení.|Mnozí kněží žili v přepychu, hromadili majetek a zanedbávali pomoc chudým.',
+      'Kdo vládl v Čechách po smrti Karla IV.?|jeho syn Václav IV.;jeho bratr Jan;Jiří z Poděbrad|Byl to nejstarší syn Karla IV.|Po Karlovi IV. vládl jeho nejstarší syn Václav IV.',
+      'Jakým panovníkem byl Václav IV.?|slabým – šlechta bojovala proti němu;silným – všichni ho poslouchali;nikdy nevládl|Učebnice o něm píše, že nebyl silný.|Václav IV. byl slabý panovník. Šlechta bojovala proti králi i mezi sebou.',
+      'Za vlády Václava IV. nejvíc trpěl prostý lid.|pravda;nepravda|Kdo to odnese, když spolu bojují páni?|Pravda. Když šlechtici bojovali, nejvíc to odnesli obyčejní lidé.',
+      'Jaká hrozivá nemoc tehdy postihla zemi?|mor;chřipka;neštovice|Středověká nemoc, říkalo se jí „černá smrt“.|Zemi postihl mor, kterému se říkalo i černá smrt.',
+      'Kým byl Zikmund Lucemburský pro Václava IV.?|mladší bratr;syn;otec|Oba byli syny Karla IV.|Zikmund byl mladší bratr Václava IV. Oba byli synové Karla IV.|*',
+      'Ve kterém roce zemřel Karel IV.?|1378;1415;1348|Bylo to ještě ve 14. století, ale ne v roce, kdy založil univerzitu.|Karel IV. zemřel roku 1378. Univerzitu založil roku 1348.|*'
+    ]},
+    hus: { name:'Mistr Jan Hus', raw:[
+      'Kým byl Jan Hus?|kněz, kazatel a profesor na pražské univerzitě;král a vojevůdce;rytíř a hejtman|Kázal v kapli a učil na univerzitě.|Jan Hus byl kněz, kazatel a profesor (mistr) na pražské univerzitě.',
+      'Kde Jan Hus kázal?|v Betlémské kapli v Praze;na hradě Karlštejně;v Táboře|Kaple v Praze má jméno podle místa, kde se narodil Ježíš.|Hus kázal v Betlémské kapli v Praze. Chodilo ho tam poslouchat mnoho lidí.',
+      'Kde se Jan Hus narodil?|v Husinci;v Táboře;v Kostnici|Podle té obce dostal i své jméno.|Hus se narodil asi roku 1371 v Husinci v jižních Čechách. Podle obce se mu říkalo Hus.',
+      'Co Hus chtěl?|aby kněží sloužili Bohu a žili v chudobě;aby odpustky byly dražší;aby se stal králem|Jako kdysi Ježíš Kristus.|Chtěl, aby kněží žili skromně v chudobě jako Ježíš a sloužili Bohu. Odsuzoval prodávání odpustků.',
+      'Kdo zakázal Husovi kázat v Praze?|papež;Jan Žižka;Karel IV.|Hlava církve.|Papež mu kázání v Praze zakázal. Hus pak odešel kázat na venkov.',
+      'Kam pozval Husa v roce 1414 král Zikmund?|na koncil do Kostnice;k papeži do Říma;do Tábora|Německé město, církevní sněm.|Zikmund ho pozval na koncil (církevní sněm) do německého města Kostnice, aby tam své myšlenky obhájil.',
+      'Co je koncil?|církevní sněm;vojenská výprava;druh zbraně|Shromáždění představitelů církve.|Koncil je církevní sněm – setkání biskupů, kardinálů a dalších představitelů církve.',
+      'Kdo je kacíř?|ten, kdo nesdílel učení církve;husitský hejtman;prodavač odpustků|Podívej se do rámečku „Kdo to je?“.|Kacíř byl člověk, který nesdílel (nepřijímal) učení církve.',
+      'Kdy byl Jan Hus upálen?|6. července 1415;6. července 1419;28. října 1415|Ten den je dnes státní svátek v létě.|Jan Hus byl upálen 6. července 1415 v Kostnici.',
+      'Proč byl Hus upálen?|neodvolal své učení;utekl z koncilu;zradil krále|„Pravdu nikdy neodvolám.“|Hus odmítl odvolat své učení a názory. Proto byl jako kacíř upálen na hranici.',
+      'Den upálení mistra Jana Husa je dnes státním svátkem.|pravda;nepravda|Co děláme 6. července?|Pravda. 6. července je státní svátek – Den upálení mistra Jana Husa.',
+      'Proč se Husovi říká „mistr“?|byl vysokoškolský učitel;byl mistr v řemesle;vyhrál rytířský turnaj|Souvisí to s univerzitou.|Mistr byl titul vysokoškolsky vzdělaného učitele. Hus byl dokonce rektorem (vedoucím) pražské univerzity.|*',
+      'Jakou řečí Hus kázal, aby mu rozuměli i obyčejní lidé?|česky;latinsky;německy|Obyčejní lidé neuměli latinu.|Hus kázal česky. Připisuje se mu i úprava českého pravopisu – háčky a čárky.|*',
+      'Král Zikmund slíbil Husovi bezpečnou cestu (glejt), ale neochránil ho.|pravda;nepravda|Proč mu lidé později vyčítali Husovu smrt?|Pravda. Hus dostal glejt – slib bezpečné cesty. Přesto byl v Kostnici zajat a upálen.|*'
+    ]},
+    husite: { name:'Husité a kalich', raw:[
+      'Jak se říkalo Husovým stoupencům?|husité;křižáci;Lucemburkové|Je to odvozené od Husova jména.|Stoupencům Husova učení se říkalo husité.',
+      'Kdo se hlásil k husitům?|chudina, měšťané, rolníci i někteří šlechtici;jen králové;jen papežovi vojáci|Byli to lidé z různých vrstev.|K husitům se hlásila chudina, měšťané, rolníci i někteří šlechtici.',
+      'Co bylo znamením (symbolem) husitů?|kalich;kříž;koruna|Nádoba, která se používala při bohoslužbě.|Symbolem husitů byl kalich.',
+      'Proč se kalich stal symbolem rovnosti všech lidí?|husité chtěli, aby víno z kalicha přijímali všichni věřící;kalich byl ze zlata;kalich vyrobil Jan Hus|Dřív z něj směli pít jen kněží.|Víno z kalicha směli pít jen představitelé církve. Husité chtěli přijímání pro všechny – proto kalich znamenal rovnost.',
+      'Jak se husitům také říkalo?|kališníci;křižáci;rytíři|Od slova kalich.|Husitům se říkalo také kališníci.',
+      'Co je defenestrace?|vyhození z okna;upálení na hranici;korunovace krále|Latinsky „fenestra“ znamená okno.|Defenestrace znamená vyhození z okna.',
+      'Kdy proběhla v Praze defenestrace?|1419;1415;1434|Čtyři roky po Husově smrti.|V roce 1419 vyhodili husité z oken radnice radní, kteří tam právě zasedali.',
+      'Kdo vedl husity při defenestraci?|kněz Jan Želivský;Jan Hus;Prokop Holý|Kněz, který má jméno podle obce Želiv.|Husity vedl kněz Jan Želivský.',
+      'Kdo zemřel ve stejném roce jako defenestrace (1419)?|král Václav IV.;Jan Žižka;král Zikmund|Byl to král, který vládl po Karlovi IV.|Roku 1419 zemřel král Václav IV. Začalo období husitských válek.',
+      'Z oken které radnice byli radní vyhozeni?|Novoměstské radnice v Praze;Staroměstské radnice v Praze;radnice v Táboře|Nové Město pražské založil Karel IV.|Bylo to z Novoměstské radnice na Karlově náměstí v Praze.|*'
+    ]},
+    zizka: { name:'Jan Žižka a Tábor', raw:[
+      'Kdo byl nejslavnějším husitským vojevůdcem?|Jan Žižka z Trocnova;Jan Želivský;Jiří z Poděbrad|Nosil pásku přes oko.|Husitům velel skvělý bojovník Jan Žižka z Trocnova.',
+      'Z jakého rodu Žižka pocházel?|z chudého šlechtického rodu;z královského rodu;z bohaté kupecké rodiny|Byl šlechtic, ale ne bohatý.|Žižka pocházel z chudého šlechtického rodu.',
+      'Kdy se Žižka asi narodil?|kolem roku 1360;kolem roku 1420;roku 1458|Byl starší než Jan Hus.|Žižka se narodil někdy kolem roku 1360.',
+      'Kde Žižka poslouchal Husova kázání?|v Betlémské kapli;v Táboře;na Karlštejně|Tam, kde Hus kázal v Praze.|Žižka byl věrným posluchačem Husa v Betlémské kapli. Přijal Husovo učení.',
+      'Které město husité založili roku 1420?|Tábor;Kostnici;Vlašim|Má jméno podle hory z Bible.|Roku 1420 založili husité v jižních Čechách město Tábor.',
+      'Jak měli lidé v Táboře žít?|v lásce, bez majetku a všichni si rovni;jako bohatí páni;každý jen sám pro sebe|„Odevzdej veškerý svůj majetek!“|V Táboře chtěli husité žít v lásce a bez majetku jako Ježíš. Všichni si měli být rovni.',
+      'Kolik hejtmanů zvolili v Táboře?|čtyři;dva;deset|Žižka byl jedním z nich.|Žižka byl zvolen jedním ze čtyř hejtmanů.',
+      'Kdo byl hejtman?|velitel husitského vojska;kněz;kupec|Starali se o vojenské záležitosti.|Hejtmani byli velitelé husitského vojska.',
+      'Kde přišel Žižka o druhé oko?|při obléhání hradu Rabí;v bitvě u Lipan;v Kostnici|Do oka ho trefila tříska.|Na druhé oko oslepl při obléhání hradu Rabí (1421), když ho zasáhla tříska.',
+      'Žižka vedl husitská vojska úspěšně, i když byl úplně slepý.|pravda;nepravda|Co píše učebnice?|Pravda. I úplně slepý vedl husity k vítězstvím.',
+      'Jak se nazvali Žižkovi příznivci z východních Čech po jeho smrti?|sirotci;kališníci;křižáci|Jako by přišli o tátu.|Říkali si sirotci – jako by osiřeli, když jim zemřel jejich vůdce.',
+      'V kterém roce Žižka zemřel?|1424;1415;1434|Deset let před bitvou u Lipan.|Jan Žižka zemřel roku 1424, nejspíš na mor.',
+      'Žižka býval v mládí zbojníkem.|pravda;nepravda|Podívej se do rámečku „Víš, že…?“.|Pravda. Vedl válku proti Rožmberkům, ale král Václav IV. mu dal milost.|*',
+      'Po Žižkovi se jmenuje pražská čtvrť. Která?|Žižkov;Vinohrady;Smíchov|Zní skoro stejně.|Pražská čtvrť Žižkov. Na vrchu Vítkov tam stojí obrovská jezdecká socha Jana Žižky.|*'
+    ]},
+    vypravy: { name:'Křížové výpravy', raw:[
+      'Kdo najal vojáky na křížové výpravy proti husitům?|papež;Jan Hus;Jan Žižka|Hlava církve.|Vojáky na výpravy proti husitům najal papež.',
+      'Proč se těmto vojákům říkalo křižáci?|měli na oděvech kříž;křičeli při boji;bojovali na křižovatkách|Kříž je symbol křesťanů.|Na oděvech měli kříž, symbol křesťanů. Proto křižáci a křížové výpravy.',
+      'Ve kterém roce začala první křížová výprava proti husitům?|1420;1415;1434|Ve stejném roce husité založili Tábor.|První křížová výprava přišla roku 1420.',
+      'Kolik bylo křížových výprav proti husitům?|pět;tři;deset|Počítej na prstech jedné ruky.|Křížových výprav proti husitům bylo celkem pět.',
+      'Jak křížové výpravy skončily?|všechny vítězstvím husitů;všechny porážkou husitů;nikdo nevyhrál|Husité byli velmi úspěšní.|Všech pět výprav skončilo vítězstvím husitů.',
+      'U kterého města se roku 1431 dala pátá výprava na útěk, jen co uslyšela husitský zpěv?|u Domažlic;u Lipan;u Sudoměře|Město na západě Čech, na Chodsku.|U Domažlic utekli křižáci, sotva uslyšeli píseň Ktož jsú boží bojovníci.',
+      'Kdo vedl husity po smrti Jana Žižky?|Prokop Holý;Jan Roháč z Dubé;Václav IV.|Měl jen knír.|Po Žižkovi vedl husity hejtman Prokop Holý.',
+      'Proč se Prokopovi říkalo Holý?|nechal si narůst jen knír, ne plnovous;neměl vlasy;neměl žádný majetek|Husitští kněží nosili plnovous.|Husitští kněží nosili plnovous. Prokop si nechal jen knír, byl tedy „oholený“ – Holý.',
+      'Husité měli pod kontrolou většinu měst v Čechách.|pravda;nepravda|Byli silní, nebo slabí?|Pravda. Většina měst v Čechách byla v rukou husitů.',
+      'Co husité udělali s korunovací krále Zikmunda?|prohlásili ji za neplatnou;slavili ji;sami ho korunovali|Zikmunda neměli rádi.|Husité korunovaci krále Zikmunda prohlásili za neplatnou.|*'
+    ]},
+    zbrane: { name:'Zbraně a vozová hradba', raw:[
+      'Proč si husité upravovali na zbraně zemědělské nářadí?|měli málo zbraní – byli to hlavně prostí lidé;bylo to lehčí než meč;chtěli vypadat jako sedláci|Kdo tvořil husitská vojska?|Vojska tvořili hlavně prostí lidé. Zbraní měli málo, a tak bojovali cepy, kosami a sekerami.',
+      'Která zbraň to je? Dřevěná násada a na ní pohyblivě připevněné kratší okované dřevo. Vznikla z nářadí na mlácení obilí.|cep;halapartna;kuše|Obilí se dřív mlátilo …|Je to cep. Původně se jím mlátilo obilí.',
+      'Která zbraň to je? Dlouhá tyč zakončená sekerou, hrotem a hákem.|halapartna;sudlice;kropáč|Má sekeru i hrot najednou.|Je to halapartna.',
+      'Která zbraň to je? Dlouhá tyč s čepelí, která připomíná narovnanou kosu.|sudlice;cep;prak|Vznikla z kosy.|Je to sudlice.',
+      'Která zbraň to je? Kožený kus se šňůrami, kterým se házely kameny.|prak;kuše;řemdih|Znáš ho z příběhu o Davidovi a Goliášovi.|Je to prak.',
+      'Která zbraň to je? Luk upevněný na pažbě, střílí šipky.|kuše;prak;houfnice|Střílí se z ní podobně jako z pušky.|Je to kuše.',
+      'Která zbraň to je? Násada, na které na řetězech visí koule s bodci.|řemdih;kropáč;cep|Koule jsou na řetězech.|Je to řemdih.',
+      'Která zbraň to je? Palice s ostrými kovovými bodci na konci.|kropáč;řemdih;halapartna|Bodce jsou přímo na palici, ne na řetězu.|Je to kropáč.',
+      'Která zbraň to je? Krátké dělo na kolech, střílelo kamenné koule.|houfnice;kuše;sudlice|Patří mezi palné zbraně.|Je to houfnice.',
+      'Co byla vozová hradba?|bojové vozy sražené k sobě a svázané řetězy;kamenná zeď kolem Tábora;hrad postavený na kolech|Opevnění z vozů.|Husité srazili bojové vozy k sobě, kola svázali řetězy a vznikla vozová hradba – opevnění.',
+      'Ve které bitvě roku 1420 husité vítězně použili vozovou hradbu?|u Sudoměře;u Lipan;u Domažlic|Bylo to v jižních Čechách hned na začátku válek.|Vozovou hradbu využili třeba ve vítězné bitvě u Sudoměře roku 1420.',
+      'Husité začali mezi prvními v Evropě používat palné zbraně.|pravda;nepravda|Houfnice je palná zbraň.|Pravda. Husité patřili k prvním v Evropě, kdo používal palné zbraně.',
+      'Kdo doprovázel husitské vojáky?|ženy a děti;jen kněží;nikdo|Šly s vojskem celé rodiny.|Vojáky doprovázely i ženy a děti.',
+      'Proč husité v bitvách vítězili?|věřili, že bojují za správnou věc, a měli dobré velitele;měli nejvíc rytířů na koních;bojovali jen v noci|Byli přesvědčeni, že pokračují v Husových myšlenkách.|Byli přesvědčení, že bojují za správnou věc. Pomáhaly jim i vozová hradba, palné zbraně a dobří hejtmani.',
+      'Husitská ruční palná zbraň se jmenovala píšťala. Které dnešní slovo z ní nejspíš vzniklo?|pistole;puška;pistácie|Zní to podobně.|Z české „píšťaly“ vzniklo podle jazykovědců slovo pistole, které se rozšířilo do mnoha jazyků.|*',
+      'Z české houfnice vzniklo slovo, které znají vojáci v mnoha zemích. Jaké?|haubice;kanón;tank|Houfnice → hau…|Z houfnice vzniklo německé slovo Haubitze a české haubice.|*'
+    ]},
+    kultura: { name:'Husitská kultura', raw:[
+      'Jak se jmenovala husitská „hymna“?|Ktož jsú boží bojovníci;Kde domov můj;Hospodine, pomiluj ny|„Ktož“ je staročesky „kdo“.|Husité zpívali píseň Ktož jsú boží bojovníci. Dodávala jim odvahu a sílu.',
+      'Co je Jistebnický kancionál?|sbírka duchovních písní v latině i češtině;kniha zákonů;mapa Tábora|Kancionál = zpěvník.|Jistebnický kancionál je sbírka duchovních písní v latině i češtině.',
+      'Kterou další známou píseň obsahuje Jistebnický kancionál?|Povstaň, povstaň, veliké město pražské;Kde domov můj;Ovčáci, čtveráci|Volá Prahu do boje.|Obsahuje i píseň Povstaň, povstaň, veliké město pražské.',
+      'Co se během husitských válek stalo s mnoha kulturními památkami?|mnoho obrazů, soch a památek bylo zničeno;postavilo se nejvíc hradů v dějinách;nic se nestalo|Husité vyplenili kláštery a hrady.|Během válek bylo zničeno velké množství památek, obrazů a soch.',
+      'Melodii písně Ktož jsú boží bojovníci použil skladatel Bedřich Smetana ve skladbách Tábor a Blaník z cyklu Má vlast.|pravda;nepravda|Smetana miloval české dějiny.|Pravda. Husitský chorál zní ve skladbách Tábor a Blaník z Mé vlasti.|*',
+      'Co znamená staročeské slovo „ktož“?|kdo;kde;kéž|Ktož jsú boží bojovníci = … jsou boží bojovníci.|„Ktož“ znamená „kdo“, „kdož“.|*'
+    ]},
+    konec: { name:'Konec husitství a Lipany', raw:[
+      'Co způsobily neustálé husitské války?|upadal obchod, zemi sužoval hlad a nemoci;lidé zbohatli;všude se stavěly nové vesnice|Války lidi vyčerpávaly.|Upadal obchod, zastavil se rozvoj umění a zemi sužoval hlad a nemoci.',
+      'Kolik českých obyvatel podle učebnice zahynulo kvůli husitským válkám v 15. století?|téměř polovina;asi desetina;skoro nikdo|Bylo to strašně moc.|Podle učebnice zahynula téměř polovina obyvatel a zaniklo několik stovek vesnic. Historici se v odhadech liší, ale ztráty byly obrovské.',
+      'Proč se husité nakonec rozdělili?|jedni chtěli dál bojovat, druzí už chtěli mír;pohádali se o kalich;nikdo je nevedl|Někteří už válku nechtěli.|Jedni (s Prokopem Holým) chtěli dál bojovat, druzí chtěli s boji skončit a spojili se s pány.',
+      'Ve které bitvě husitské vojsko zaniklo?|u Lipan;u Domažlic;u Sudoměře|Maroldovo panoráma.|V bitvě u Lipan byli prostí husité poraženi a husitské vojsko zaniklo.',
+      'Kdy byla bitva u Lipan?|1434;1420;1415|Pár let po Domažlicích.|Bitva u Lipan byla roku 1434.',
+      'Kdo bojoval v bitvě u Lipan?|husité proti husitům spojeným s pány;husité proti křižákům;Češi proti Turkům|Husité se rozdělili.|U Lipan bojovali husité Prokopa Holého proti husitům, kteří se spojili s panským vojskem.',
+      'Koho museli husité roku 1436 přijmout za českého krále?|Zikmunda Lucemburského;Jiřího z Poděbrad;Ladislava Pohrobka|Toho, kdo pozval Husa do Kostnice.|Roku 1436 museli husité souhlasit s nástupem krále Zikmunda Lucemburského na český trůn.',
+      'Kdo byl proti zvolení Zikmunda a vedl zbytek táborů po Lipanech?|Jan Roháč z Dubé;Jan Želivský;Prokop Holý|Jméno připomíná zvíře s rohy.|Jan Roháč z Dubé se po Lipanech ujal velení zbylé táborské obce.',
+      'Kdo namaloval panoráma Bitva u Lipan?|Luděk Marold;Mikoláš Aleš;Josef Lada|Český malíř 19. století, jméno je i v názvu.|Maroldovo panoráma namaloval Luděk Marold. Je to největší obraz v Česku.',
+      'Co je panoráma (v učebnici)?|rozměrný malovaný obraz doplněný plastickým popředím;malá tužková kresba;socha z bronzu|Podívej se do rámečku „Co to je?“.|Panoráma je rozměrný malovaný obraz, před kterým jsou skutečné předměty (plastické popředí).',
+      'Jaký další význam má slovo panoráma?|široký výhled do krajiny;malý obrázek;hudební nástroj|Z rozhledny…|Panoráma je i široký výhled. Například: Z rozhledny jsme viděli celé panoráma Krkonoš.|*',
+      'Jak zůstaly české země po husitských válkách?|velmi zpustošené;bohatší než dřív;úplně bez změny|Zapamatuj si!|České země zůstaly po husitských válkách velmi zpustošené.'
+    ]},
+    pohusit: { name:'Doba pohusitská', raw:[
+      'Kdy zemřel český král Zikmund Lucemburský?|1437;1378;1458|Rok po tom, co ho husité přijali.|Zikmund Lucemburský zemřel roku 1437.',
+      'Co znamená, že rod vymřel „po meči“?|zemřel poslední mužský potomek rodu;rod přišel o zbraně;všichni padli v bitvě|Meč nosili muži.|Po meči = v mužské linii. Zikmund neměl syna, a tak Lucemburkové vymřeli po meči.',
+      'Který další rod u nás vymřel po meči?|Přemyslovci – roku 1306;Habsburkové – roku 1437;Lucemburkové – roku 1378|Václav III. byl zavražděn v Olomouci.|Přemyslovci vymřeli po meči roku 1306 smrtí Václava III.',
+      'Který panovník NEPATŘÍ k Lucemburkům?|Jiří z Poděbrad;Václav IV.;Jan Lucemburský|Lucemburkové: Jan, Karel IV., Václav IV., Zikmund.|Jiří z Poděbrad byl český šlechtic. Lucemburkové byli Jan, Karel IV., Václav IV. a Zikmund.',
+      'Jak se přezdívalo Zikmundovi?|liška ryšavá;král Holec;husitský král|Měl zrzavé vlasy a byl vychytralý.|Liška ryšavá – měl ryšavé (zrzavé) vousy a vlasy a byl prohnaný. Lidé mu vyčítali Husovu smrt.',
+      'Kdo nastoupil na trůn po Zikmundovi?|Albrecht Habsburský, manžel Zikmundovy dcery;Jan Hus;Jiří z Poděbrad|Byl to Zikmundův zeť.|Po Zikmundovi nastoupil manžel jeho dcery Albrecht Habsburský. Brzy však zemřel.',
+      'Proč dostal Ladislav přezdívku Pohrobek?|narodil se až po smrti svého otce;byl pohřbený dvakrát;bydlel u hrobky|Když se narodil, otec už byl v hrobě.|Ladislav se narodil až po otcově smrti, proto Pohrobek.',
+      'Proč se Ladislavovi říkalo „král Holec“?|byl velmi mladý a ještě neměl vousy;byl holohlavý;byl chudý|Holec = holobrádek.|Byl velmi mladý a ještě mu nerostly vousy.',
+      'Kolik let zůstaly české země bez krále?|13;3;30|Učebnice: „celých … let“.|České země zůstaly celých 13 let bez krále. O moc soupeřili šlechtici.',
+      'Na co Ladislav Pohrobek podle odborníků zemřel?|na leukemii (rakovinu krve);otrávil ho Jiří z Poděbrad;padl v bitvě|V roce 1985 zkoumali jeho kosti.|Dřív se myslelo, že ho otrávil Jiří z Poděbrad. Roku 1985 odborníci z kostí zjistili leukemii.',
+      'Kdo obnovil v zemi pořádek místo mladého Ladislava?|šlechtic Jiří z Poděbrad;Jan Roháč z Dubé;Albrecht Habsburský|Později se sám stal králem.|Zemi začal spravovat šlechtic Jiří z Poděbrad. Cesty byly bezpečné a obchod vzkvétal.',
+      'Kdy se Jiří z Poděbrad stal českým králem?|1458;1437;1415|Volba českého krále – obrázek v učebnici.|Jiří z Poděbrad byl zvolen českým králem roku 1458.',
+      'Čím byl Jiří z Poděbrad výjimečný?|byl jediný český král bez královského původu;byl nejmladší král;byl zároveň papežem|Byl „jen“ šlechtic.|Jiří byl jediný český panovník, jehož původ nebyl královský – byl ze šlechtického rodu.',
+      'Jak se Jiřímu z Poděbrad přezdívá?|husitský král;král Holec;liška ryšavá|Podporoval kališníky.|Jiřímu se říká husitský král.',
+      'Jak se nazývá doba vlády Jiřího z Poděbrad?|doba poděbradská;doba temna;doba lucemburská|Podle jeho jména.|Doba jeho vlády se nazývá doba poděbradská. Přinesla klid, pořádek a hospodářský vzestup.',
+      'Koho chtěla při volbě krále část šlechty místo Jiřího?|Matyáše Korvína;Karla IV.;Jana Žižku|„To je pravý šlechtic!“|Někteří chtěli uherského Matyáše Korvína. Králem ale zvolili Jiřího z Poděbrad.',
+      'Jiří z Poděbrad navrhoval, aby se evropští panovníci spojili a spory řešili bez války.|pravda;nepravda|Byl výborný diplomat.|Pravda. Jeho návrh míru mezi státy se dnes připomíná jako jedna z prvních myšlenek spojené Evropy.|*',
+      'Kdo byl prvním Lucemburkem na českém trůnu?|Jan Lucemburský;Karel IV.;Zikmund|Byl to otec Karla IV.|Prvním byl Jan Lucemburský, otec Karla IV.|*'
+    ]},
+    pocty: { name:'Počítáme s letopočty (M)', raw:[
+      'Jan Hus se narodil asi roku 1371 a zemřel roku 1415. V kolika letech zemřel?|#44|Od roku úmrtí odečti rok narození.|V: 1415 − 1371 = 44. O: Jan Hus zemřel asi ve 44 letech.',
+      'Podle učebnice trvaly křížové výpravy od roku 1420 do roku 1433. Kolik let to bylo?|#13|Odečti: 1433 − 1420.|V: 1433 − 1420 = 13. O: Křížové výpravy trvaly podle učebnice 13 let. (Pátá a poslední výprava byla roku 1431, proto jinde najdeš 1420–1431.)',
+      'Hus byl upálen roku 1415. Kolik let od té doby uplynulo do roku 2026?|#611|2026 − 1415.|V: 2026 − 1415 = 611. O: Uplynulo 611 let.',
+      'Hus zemřel roku 1415, defenestrace byla roku 1419. Kolik let uplynulo mezi nimi?|#4|1419 − 1415.|V: 1419 − 1415 = 4. O: Uplynuly 4 roky.',
+      'Žižka se narodil asi roku 1360 a zemřel roku 1424. Kolik mu bylo let?|#64|1424 − 1360.|V: 1424 − 1360 = 64. O: Žižkovi bylo asi 64 let.',
+      'Tábor založili roku 1420, bitva u Lipan byla roku 1434. Kolik let uplynulo?|#14|1434 − 1420.|V: 1434 − 1420 = 14. O: Uplynulo 14 let.',
+      'Ladislav Pohrobek se narodil roku 1440 a zemřel roku 1457. Kolik mu bylo let?|#17|1457 − 1440.|V: 1457 − 1440 = 17. O: Ladislavovi bylo 17 let.',
+      'Václav IV. vládl od roku 1378 do roku 1419. Kolik let vládl?|#41|1419 − 1378.|V: 1419 − 1378 = 41. O: Václav IV. vládl 41 let.',
+      'Hus odjel do Kostnice roku 1414, narodil se asi roku 1371. Kolik mu tehdy bylo let?|#43|1414 − 1371.|V: 1414 − 1371 = 43. O: Husovi bylo asi 43 let.',
+      'Žižka zemřel roku 1424, Hus roku 1415. O kolik let později zemřel Žižka?|#9|1424 − 1415.|V: 1424 − 1415 = 9. O: Žižka zemřel o 9 let později.',
+      'Jiří z Poděbrad se stal králem roku 1458 a zemřel roku 1471. Kolik let byl králem?|#13|1471 − 1458.|V: 1471 − 1458 = 13. O: Jiří z Poděbrad byl králem 13 let.',
+      'Křížových výprav bylo 5. Kdyby v každé bylo 20 000 vojáků, kolik vojáků by přišlo celkem?|#100000|5 · 20 000.|V: 5 · 20 000 = 100 000. O: Celkem by přišlo 100 000 vojáků.',
+      'Bitva u Lipan byla roku 1434. Ve kterém století to bylo? Napiš číslo.|#15|Roky 1401–1500 patří do 15. století.|Rok 1434 patří do 15. století (roky 1401–1500).|*',
+      'Maroldovo panoráma Bitva u Lipan je dlouhé asi 95 m a vysoké 11 m. Jaký je jeho obsah v m²?|#1045|Obsah obdélníku = a · b.|V: 95 · 11 = 1 045. O: Obsah obrazu je asi 1 045 m².|*',
+      'Představ si vozovou hradbu z 30 vozů. Na každém voze je 18 bojovníků. Kolik bojovníků je na vozech?|#540|30 · 18.|V: 30 · 18 = 540. O: Na vozech je 540 bojovníků.|*',
+      'Mezi bitvou u Lipan (1434) a volbou Jiřího z Poděbrad králem (1458) uplynulo kolik let?|#24|1458 − 1434.|V: 1458 − 1434 = 24. O: Uplynulo 24 let.|*'
+    ]}
+  };
+  const ORDER = Object.keys(T);
+  const ITEMS = [];
+  ORDER.forEach(t => T[t].raw.forEach(line => {
+    const p = line.split('|');
+    const it = { t, text:p[0], hint:p[2], why:p[3], h:p[4]==='*' };
+    if (p[1][0]==='#'){ it.num = true; it.ans = p[1].slice(1); }
+    else { it.opts = p[1].split(';'); it.ans = it.opts[0]; it.pn = p[1]==='pravda;nepravda'; }
+    ITEMS.push(it);
+  }));
+  const fmtN = s => String(s).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+
+  /* ================================================================
+     OBSAH – učení (pevný text appky)
+     ================================================================ */
+  const LEARN = [
+    { id:'pocatky', title:'Počátky husitství', page:'str. 41', body:`
+      <ul>
+        <li>Na <b>přelomu 14. a 15. století</b> (kolem roku 1400) jsou lidé nespokojení s <b>církví</b>.</li>
+        <li>Mnozí kněží žili v <b>přepychu</b>, hromadili majetek a nepomáhali chudým.</li>
+        <li>Největší odpor vyvolávalo prodávání <b>odpustků</b> – listin, které za peníze slibovaly odpuštění hříchů.</li>
+        <li>Po smrti Karla IV. (1378) vládl jeho syn <b>Václav IV.</b> – slabý panovník. Šlechta bojovala proti králi i mezi sebou.</li>
+        <li>Nejvíc trpěl <b>prostý lid</b>. Zemi navíc postihl <b>mor</b>.</li>
+      </ul>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>Moru se říkalo „černá smrt“. Šířily ho blechy z krys.</li>
+        <li>Zikmund Lucemburský, který se objeví v dalších kapitolách, byl mladší bratr Václava IV.</li>
+      </ul></div>`,
+      check:[['Co byly odpustky?','Listiny od církve, které za peníze slibovaly odpuštění hříchů.'],['Kdo vládl po Karlovi IV.?','Jeho syn Václav IV.']] },
+    { id:'hus', title:'Mistr Jan Hus', page:'str. 41', body:`
+      <ul>
+        <li><b>Jan Hus</b> se narodil asi roku <b>1371 v Husinci</b>. Byl <b>kněz, kazatel a profesor</b> na pražské univerzitě.</li>
+        <li>Kázal česky v <b>Betlémské kapli v Praze</b>. Chtěl, aby kněží žili v chudobě jako Ježíš. Odsuzoval odpustky.</li>
+        <li>Papež mu kázání v Praze zakázal – Hus kázal na venkově.</li>
+        <li>Roku <b>1414</b> ho král <b>Zikmund</b> pozval na <b>koncil</b> (církevní sněm) do <b>Kostnice</b>.</li>
+        <li>Byl zajat a prohlášen za <b>kacíře</b>. Své učení neodvolal, a proto byl <b>6. července 1415 upálen</b>.</li>
+        <li>6. červenec je dnes <b>státní svátek</b>.</li>
+      </ul>
+      <div class="box word"><h3>Slovníček</h3><ul>
+        <li><b>koncil</b> – církevní sněm</li>
+        <li><b>kacíř</b> – ten, kdo nesdílel učení církve</li>
+        <li><b>mistr</b> – titul vysokoškolského učitele</li>
+      </ul></div>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>Hus byl i rektorem (vedoucím) pražské univerzity.</li>
+        <li>Připisuje se mu úprava českého pravopisu – háčky a čárky, které píšeš ve škole.</li>
+        <li>Zikmund dal Husovi <b>glejt</b> – slib bezpečné cesty. Přesto ho v Kostnici neochránil.</li>
+        <li>Velký pomník Jana Husa stojí na Staroměstském náměstí v Praze. Odhalili ho roku 1915, přesně 500 let po Husově smrti.</li>
+      </ul></div>`,
+      check:[['Kde Hus kázal?','V Betlémské kapli v Praze.'],['Kdy a kde byl upálen?','6. července 1415 v Kostnici.'],['M: V kolika letech Hus zemřel?','1415 − 1371 = 44, asi ve 44 letech.']] },
+    { id:'husite', title:'Husité a kalich', page:'str. 42', body:`
+      <ul>
+        <li>Husova smrt pobouřila mnoho lidí. Jeho učení šířili <b>husité</b> – chudina, měšťané, rolníci i někteří šlechtici.</li>
+        <li>Znamením husitů byl <b>kalich</b> – symbol <b>rovnosti všech lidí</b>. Husitům se říkalo i <b>kališníci</b>.</li>
+        <li>Roku <b>1419</b> proběhla v Praze <b>defenestrace</b>: husité v čele s knězem <b>Janem Želivským</b> vyhodili z oken radnice radní.</li>
+        <li>Téhož roku umírá <b>král Václav IV.</b> Začíná období <b>husitských válek</b>.</li>
+      </ul>
+      <div class="box word"><h3>Slovníček</h3><ul>
+        <li><b>kalich</b> – nádoba na víno při bohoslužbě. Pít z něj směli jen kněží, husité chtěli přijímání pro všechny.</li>
+        <li><b>defenestrace</b> – vyhození z okna (latinsky fenestra = okno)</li>
+      </ul></div>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>Radní vyletěli z oken <b>Novoměstské radnice</b> na Karlově náměstí v Praze.</li>
+      </ul></div>`,
+      check:[['Co bylo symbolem husitů?','Kalich.'],['Co je defenestrace?','Vyhození z okna.']] },
+    { id:'zizka', title:'Jan Žižka a Tábor', page:'str. 42–43', body:`
+      <ul>
+        <li><b>Jan Žižka z Trocnova</b> se narodil kolem roku 1360 v <b>chudém šlechtickém rodu</b>. Poslouchal Husa v Betlémské kapli.</li>
+        <li>Roku <b>1420</b> založili husité v jižních Čechách <b>město Tábor</b>. Lidé tam měli žít v lásce, bez majetku a všichni si rovni.</li>
+        <li>Žižka byl jedním ze čtyř <b>hejtmanů</b> (velitelů vojska).</li>
+        <li>Na druhé oko oslepl při obléhání <b>hradu Rabí</b>. I <b>úplně slepý</b> vedl husity k vítězstvím.</li>
+        <li>Zemřel roku <b>1424</b>. Jeho příznivci z východních Čech si pak říkali <b>sirotci</b>.</li>
+      </ul>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>V mládí byl Žižka zbojníkem, ale král Václav IV. mu dal milost.</li>
+        <li>Kde přišel o první oko, se přesně neví. Učebnice uvádí boj s řádem německých rytířů.</li>
+        <li>Na pražském vrchu Vítkov stojí socha Žižky na koni – jedna z největších jezdeckých soch na světě. Pod ní je čtvrť <b>Žižkov</b>.</li>
+        <li>Tábor má jméno podle hory Tábor z Bible.</li>
+      </ul></div>`,
+      check:[['Které město husité založili a kdy?','Tábor, roku 1420.'],['Kde Žižka přišel o druhé oko?','Při obléhání hradu Rabí.']] },
+    { id:'vypravy', title:'Křížové výpravy', page:'str. 43', body:`
+      <ul>
+        <li>Proti husitům posílal <b>papež</b> vojska. Vojáci měli na oděvu <b>kříž</b> – byli to <b>křižáci</b> a výpravy <b>křížové</b>.</li>
+        <li>Výprav bylo <b>pět</b> a <b>všechny skončily vítězstvím husitů</b>.</li>
+        <li>Roku <b>1431 u Domažlic</b> utekla pátá výprava, jen co uslyšela zpěv blížících se husitů.</li>
+        <li>Husité měli pod kontrolou většinu měst v Čechách. Korunovaci Zikmunda prohlásili za neplatnou.</li>
+        <li>Po Žižkově smrti vedl husity hejtman <b>Prokop Holý</b>.</li>
+      </ul>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>Husitští kněží nosili plnovous. Prokop si nechal jen knír, a proto se mu říkalo Holý.</li>
+        <li>Učebnice píše, že výpravy byly v letech 1420–1433. Poslední, pátá výprava ale byla roku 1431, proto v jiných knihách najdeš 1420–1431.</li>
+      </ul></div>`,
+      check:[['Kolik bylo křížových výprav a jak skončily?','Pět, všechny vítězstvím husitů.'],['Kdo vedl husity po Žižkovi?','Prokop Holý.']] },
+    { id:'zbrane', title:'Zbraně husitů a vozová hradba', page:'str. 44', body:`
+      <ul>
+        <li>Husitská vojska tvořili hlavně <b>prostí lidé</b>. Zbraní měli málo, a tak si upravili <b>zemědělské nářadí</b> – cepy, kosy, sekery.</li>
+        <li>Zbraně: <b>cep, řemdih, kropáč, halapartna, sudlice, prak, kuše, houfnice</b>.</li>
+        <li>Mezi prvními v Evropě používali <b>palné zbraně</b>.</li>
+        <li><b>Vozová hradba</b>: bojové vozy srazili k sobě, kola svázali řetězy – vzniklo opevnění. Použili ji např. u <b>Sudoměře (1420)</b>.</li>
+        <li>Veliteli byli <b>hejtmani</b>. Vojáky doprovázely i <b>ženy a děti</b>.</li>
+      </ul>
+      <div class="box word"><h3>Poznávačka zbraní</h3><ul>
+        <li><b>cep</b> – násada s pohyblivým okovaným dřevem (z nářadí na mlácení obilí)</li>
+        <li><b>řemdih</b> – koule s bodci na řetězech</li>
+        <li><b>kropáč</b> – palice s bodci</li>
+        <li><b>halapartna</b> – tyč se sekerou, hrotem a hákem</li>
+        <li><b>sudlice</b> – tyč s čepelí jako narovnaná kosa</li>
+        <li><b>prak</b> – na házení kamenů</li>
+        <li><b>kuše</b> – luk na pažbě, střílí šipky</li>
+        <li><b>houfnice</b> – krátké dělo na kolech</li>
+      </ul></div>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>Z husitské ruční zbraně zvané <b>píšťala</b> vzniklo slovo <b>pistole</b> a z <b>houfnice</b> slovo <b>haubice</b>. Česká slova tak „odešla“ do světa.</li>
+      </ul></div>`,
+      check:[['Proč husité bojovali zemědělským nářadím?','Byli to prostí lidé a měli málo zbraní.'],['Co je vozová hradba?','Vozy sražené k sobě a svázané řetězy jako opevnění.']] },
+    { id:'kultura', title:'Husitská kultura', page:'str. 44', body:`
+      <ul>
+        <li>Husité věřili, že bojují za správnou věc. Zpívali píseň <b>Ktož jsú boží bojovníci</b> – jejich „hymnu“.</li>
+        <li>Během válek bylo <b>zničeno</b> mnoho památek, obrazů a soch.</li>
+        <li>Zachoval se <b>Jistebnický kancionál</b> – sbírka duchovních písní v latině i češtině. Je v něm i píseň Povstaň, povstaň, veliké město pražské.</li>
+      </ul>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>„Ktož“ je staročesky „kdo“.</li>
+        <li>Melodii husitského chorálu použil Bedřich Smetana ve skladbách <b>Tábor</b> a <b>Blaník</b> z cyklu Má vlast.</li>
+      </ul></div>
+      <div class="box legend"><h3>Pověst, nebo fakt? – Blaník u Vlašimi</h3>
+        Pověst vypráví, že v hoře Blaník spí rytíři, kteří přijdou na pomoc, až bude české zemi nejhůř. Smetana ve skladbě Blaník použil husitský chorál, jako by v hoře spali husitští bojovníci.
+        <br><b>Je to pověst</b>, ne historický fakt. Ale Blaník je skutečná hora kousek od Vlašimi – můžeš se tam vydat na výlet.
+      </div>`,
+      check:[['Jak se jmenovala husitská „hymna“?','Ktož jsú boží bojovníci.'],['Co je Jistebnický kancionál?','Sbírka duchovních písní v latině i češtině.']] },
+    { id:'konec', title:'Konec husitství a Lipany', page:'str. 43', body:`
+      <ul>
+        <li>Války lidi vyčerpaly: upadal obchod, byl <b>hlad a nemoci</b>. Husité vyplenili mnoho klášterů, hradů i měst.</li>
+        <li>Husité se <b>rozdělili</b>: jedni (s Prokopem Holým) chtěli dál bojovat, druzí se spojili s pány.</li>
+        <li><b>Bitva u Lipan roku 1434</b> – prostí husité byli poraženi a <b>husitské vojsko zaniklo</b>.</li>
+        <li>Roku <b>1436</b> přijali husité za krále <b>Zikmunda Lucemburského</b>. Proti byl <b>Jan Roháč z Dubé</b>.</li>
+        <li>České země zůstaly velmi <b>zpustošené</b>.</li>
+      </ul>
+      <div class="box word"><h3>Slovníček</h3><ul>
+        <li><b>panoráma</b> – rozměrný malovaný obraz s plastickým popředím; také široký výhled do krajiny</li>
+      </ul></div>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li><b>Maroldovo panoráma</b> Bitva u Lipan (malíř Luděk Marold) je největší obraz v Česku – asi 11 m vysoký a 95 m dlouhý. Je v Praze na Výstavišti.</li>
+        <li>Lipany leží ve Středočeském kraji, nedaleko Kouřimi. Na místě bitvy stojí kamenná mohyla.</li>
+      </ul></div>`,
+      check:[['Kdy a kde husitské vojsko zaniklo?','V bitvě u Lipan roku 1434.'],['Kdo se stal králem roku 1436?','Zikmund Lucemburský.']] },
+    { id:'pohusit', title:'Doba pohusitská', page:'str. 46', body:`
+      <ul>
+        <li>Roku <b>1437</b> zemřel <b>Zikmund Lucemburský</b>. Neměl syna – <b>Lucemburkové vymřeli po meči</b>.</li>
+        <li>Králem se stal manžel jeho dcery <b>Albrecht Habsburský</b>, brzy ale zemřel.</li>
+        <li>Jeho syn <b>Ladislav Pohrobek</b> se narodil až po otcově smrti. Byl malý, a tak byly české země <b>13 let bez krále</b>.</li>
+        <li>Pořádek obnovil šlechtic <b>Jiří z Poděbrad</b>. Ladislav zemřel v <b>17 letech</b> – podle výzkumu z roku 1985 na <b>leukemii</b>.</li>
+        <li>Roku <b>1458</b> byl Jiří z Poděbrad zvolen <b>českým králem</b>. Byl to <b>jediný český král bez královského původu</b>, říká se mu <b>husitský král</b>.</li>
+        <li>Byl výborný diplomat, přinesl <b>klid a pořádek</b>. Doba jeho vlády = <b>doba poděbradská</b>.</li>
+      </ul>
+      <div class="box word"><h3>Slovníček</h3><ul>
+        <li><b>vymřít po meči</b> – zemře poslední mužský potomek rodu</li>
+        <li><b>Pohrobek</b> – dítě narozené po smrti otce</li>
+        <li><b>Holec</b> – mladík bez vousů (Ladislavovi se říkalo „král Holec“)</li>
+      </ul></div>
+      <div class="box check"><h3>Zopakuj si (otázky z učebnice)</h3><ul>
+        <li>Který další rod vymřel po meči? → <b>Přemyslovci roku 1306</b>, posledním byl Václav III.</li>
+        <li>Lucemburkové na českém trůnu: <b>Jan Lucemburský, Karel IV., Václav IV., Zikmund</b>.</li>
+        <li>Zikmundovi se přezdívalo <b>liška ryšavá</b> – měl zrzavé vousy a byl vychytralý. Lidé mu vyčítali Husovu smrt.</li>
+      </ul></div>
+      <div class="box fact"><h3>Víš, že…?</h3><ul>
+        <li>Jiří z Poděbrad navrhoval, aby se panovníci v Evropě spojili a spory řešili bez války. Dnes se to připomíná jako jedna z prvních myšlenek spojené Evropy.</li>
+      </ul></div>`,
+      check:[['Proč se Ladislavovi říkalo Pohrobek?','Narodil se až po smrti svého otce.'],['Čím byl Jiří z Poděbrad výjimečný?','Byl jediný český král bez královského původu.']] }
+  ];
+  const GLOSSARY = [
+    ['odpustky','listiny od církve, které za peníze slibovaly odpuštění hříchů'],['koncil','církevní sněm'],['kacíř','ten, kdo nesdílel učení církve'],
+    ['husité','stoupenci Husova učení'],['kalich','symbol husitů a rovnosti všech lidí'],['kališníci','jiné jméno pro husity'],
+    ['defenestrace','vyhození z okna'],['hejtman','velitel husitského vojska'],['křižáci','vojáci papeže s křížem na oděvu'],
+    ['sirotci','Žižkovi příznivci po jeho smrti'],['vozová hradba','vozy svázané řetězy jako opevnění'],['kancionál','zpěvník, sbírka písní'],
+    ['panoráma','rozměrný obraz s plastickým popředím; široký výhled'],['po meči','v mužské linii rodu'],['Pohrobek','narozený po smrti otce']
+  ];
+
+  /* ---------- stav ---------- */
+  const KEY = 'husitstvi-v1';
+  const APP_ID = 'husitstvi';
+  const TOTAL = 15;
+  const def = () => ({ stars:0, best:0, stat:{}, sel:ORDER.slice(), lvl:1, lvlOsa:1, read:{} });
+  let S = (function(){ try { const r = localStorage.getItem(KEY); if (r) return Object.assign(def(), JSON.parse(r)); } catch(e) {} return def(); })();
+  S.sel = S.sel.filter(t => ORDER.includes(t));
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+  function logRound(E){
+    try { const LK='uceni-historie-v1', H=JSON.parse(localStorage.getItem(LK)||'[]'); H.push(E); localStorage.setItem(LK, JSON.stringify(H.slice(-1500))); } catch(e) {}
+    try { if (window.UceniSync) window.UceniSync.push(E, S); } catch(e) {}
+  }
+
+  /* ---------- zobrazení ---------- */
+  const VIEWS = ['vLearn','vSetup','vGame','vResult','vOsaSetup','vOsa'];
+  let tab = 'vLearn';
+  function show(v){
+    VIEWS.forEach(id => $(id).hidden = id!==v);
+    const playing = v==='vGame' || v==='vOsa';
+    $('tabs').hidden = playing; $('vStats').hidden = playing || v==='vLearn';
+    if (['vLearn','vSetup','vOsaSetup'].includes(v)) tab = v;
+    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v===tab));
+  }
+  $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.v==='vSetup') renderSetup(); if (b.dataset.v==='vOsaSetup') renderOsaSetup();
+    show(b.dataset.v); });
+  function renderStats(){ $('stStars').textContent = S.stars; $('stBest').textContent = S.best; }
+  function renderBarsAll(){
+    const box = $('bars'); box.innerHTML = '';
+    ORDER.concat(['osa']).forEach(t => {
+      const s = S.stat[t] || {ok:0,bad:0}, n = s.ok+s.bad, pc = n ? Math.round(100*s.ok/n) : null;
+      const row = el('div','bar');
+      row.appendChild(el('span','nm', t==='osa' ? 'Časová osa' : T[t].name));
+      const tr = el('span','tr'), fl = el('span','fl' + (pc===null ? '' : pc>=80 ? '' : pc>=50 ? ' mid' : ' low'));
+      fl.style.width = (pc||0)+'%'; tr.appendChild(fl); row.appendChild(tr);
+      row.appendChild(el('span','pc', pc===null ? '–' : pc+' %'));
+      box.appendChild(row);
+    });
+  }
+
+  /* ---------- učení ---------- */
+  function renderLearn(){
+    const box = $('chapters'); box.innerHTML = '';
+    LEARN.forEach((c, i) => {
+      const d = el('details','chap'); d.id = 'ch-'+c.id;
+      const s = el('summary');
+      s.appendChild(el('span','num', String(i+1)));
+      s.appendChild(document.createTextNode(c.title));
+      const ok = el('span','ok', S.read[c.id] ? '✓ přečteno' : c.page); s.appendChild(ok);
+      d.appendChild(s);
+      const b = el('div','chapbody');
+      b.insertAdjacentHTML('beforeend', c.body); // pevný text appky
+      const chk = el('div','box check'); chk.appendChild(el('h3',null,'Vyzkoušej se – klepni na otázku'));
+      const rq = el('div','reveal-q');
+      c.check.forEach(([q,a]) => { const bt = el('button'); bt.type='button'; bt.appendChild(document.createTextNode(q)); bt.appendChild(el('span','a', a)); bt.onclick = () => bt.classList.toggle('open'); rq.appendChild(bt); });
+      chk.appendChild(rq); b.appendChild(chk);
+      const acts = el('div','stack');
+      const bRead = el('button','btn ghost small', S.read[c.id] ? '✓ Mám přečteno' : 'Mám přečteno'); bRead.type='button';
+      bRead.onclick = () => { S.read[c.id] = !S.read[c.id]; save(); bRead.textContent = S.read[c.id] ? '✓ Mám přečteno' : 'Mám přečteno'; ok.textContent = S.read[c.id] ? '✓ přečteno' : c.page; };
+      const bGo = el('button','btn small','Procvičit tuto kapitolu'); bGo.type='button';
+      bGo.onclick = () => { start([c.id]); };
+      acts.appendChild(bRead); acts.appendChild(bGo); b.appendChild(acts);
+      d.appendChild(b); box.appendChild(d);
+    });
+    // slovníček pojmů
+    const g = el('details','chap'); const gs = el('summary'); gs.appendChild(el('span','num','A–Z')); gs.appendChild(document.createTextNode('Slovníček pojmů')); g.appendChild(gs);
+    const gb = el('div','chapbody'); const gl = el('div','glossary');
+    GLOSSARY.forEach(([w,m]) => { const r = el('div'); r.appendChild(el('b',null,w)); r.appendChild(document.createTextNode(' – '+m)); gl.appendChild(r); });
+    gb.appendChild(gl); g.appendChild(gb); box.appendChild(g);
+    // výlety
+    const v = el('details','chap'); const vs = el('summary'); vs.appendChild(el('span','num','🗺')); vs.appendChild(document.createTextNode('Kam na výlet za husity')); v.appendChild(vs);
+    const vb = el('div','chapbody');
+    vb.insertAdjacentHTML('beforeend', `<ul>
+      <li><b>Betlémská kaple</b> (Praha) – kde kázal Jan Hus</li>
+      <li><b>Vítkov</b> (Praha-Žižkov) – socha Jana Žižky na koni</li>
+      <li><b>Tábor</b> – husitské město, Husitské muzeum a podzemní chodby</li>
+      <li><b>Lipany</b> u Kouřimi – mohyla na místě bitvy</li>
+      <li><b>Maroldovo panoráma</b> (Praha, Výstaviště) – obraz bitvy u Lipan</li>
+      <li><b>Blaník</b> u Vlašimi – hora z pověsti o blanických rytířích</li>
+    </ul><p class="note">Před cestou si s rodiči ověřte otevírací dobu.</p>`);
+    v.appendChild(vb); box.appendChild(v);
+  }
+
+  /* ---------- procvičování ---------- */
+  function renderSetup(){
+    const box = $('topics'); box.innerHTML = '';
+    ORDER.forEach(t => {
+      const b = el('button','tchip', T[t].name); b.type='button'; b.setAttribute('aria-pressed', S.sel.includes(t));
+      b.onclick = () => { S.sel = S.sel.includes(t) ? S.sel.filter(x=>x!==t) : ORDER.filter(x => x===t || S.sel.includes(x)); save(); renderSetup(); };
+      box.appendChild(b);
+    });
+    $('lvl').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.l===S.lvl));
+    const ok = S.sel.length>0;
+    $('btnStart').disabled = !ok;
+    $('btnStart').textContent = ok ? 'Začít kolo' : 'Vyber aspoň jeden okruh';
+  }
+
+  let R = null, streak = 0;
+  function buildRound(sel){
+    const pools = {};
+    sel.forEach(t => { pools[t] = shuffle(ITEMS.filter(it => it.t===t && (S.lvl===2 || !it.h))); });
+    const topics = sel.filter(t => pools[t].length);
+    const weight = t => { const s = S.stat[t]; if (!s || s.ok+s.bad<5) return 1; return 1 + s.bad/(s.ok+s.bad); };
+    const out = [], used = {};
+    const total = Math.min(TOTAL, topics.reduce((a,t)=>a+pools[t].length,0) >= TOTAL ? TOTAL : topics.reduce((a,t)=>a+pools[t].length,0));
+    let guard = 0;
+    while (out.length < total && guard++ < 500){
+      topics.sort((a,b) => ((used[a]||0)/weight(a)) - ((used[b]||0)/weight(b)) || Math.random()-0.5);
+      const t = topics.find(x => (used[x]||0) < pools[x].length); if (!t) break;
+      out.push(pools[t][used[t]||0]); used[t] = (used[t]||0)+1;
+    }
+    return shuffle(out);
+  }
+  function start(sel){
+    const s = sel || S.sel;
+    const q = buildRound(s);
+    R = { sel:s, q, n:q.length, i:0, tries:0, locked:false, errors:0, stars:0, marks:[], misses:[], typed:'' };
+    show('vGame'); renderGame(); window.scrollTo(0,0);
+  }
+  function renderGame(){
+    const it = R.q[R.i];
+    $('question').textContent = it.text;
+    $('ask').textContent = it.num ? 'Spočítej a napiš výsledek.' : it.pn ? 'Pravda, nebo nepravda?' : 'Vyber správnou odpověď.';
+    const tg = $('tags'); tg.innerHTML = '';
+    tg.appendChild(el('span','tag', T[it.t].name));
+    if (it.h) tg.appendChild(el('span','tag star','⭐ výzva'));
+    renderDots($('dots'), R.marks, R.n, R.i);
+    setFb($('fb'), '', '', '');
+    $('nextWrap').hidden = true;
+    const o = $('opts'); o.innerHTML = '';
+    if (it.num){
+      o.hidden = true; $('numArea').hidden = false; R.typed = ''; renderNum(false);
+    } else {
+      o.hidden = false; $('numArea').hidden = true;
+      const opts = it.pn ? it.opts.slice() : shuffle(it.opts.slice());
+      const maxLen = Math.max.apply(null, opts.map(x => x.length));
+      o.className = 'opts ' + (maxLen<=12 ? 'g2' : 'g1');
+      opts.forEach(v => { const bt = el('button','opt', v); bt.type='button'; bt.dataset.v = v; o.appendChild(bt); });
+    }
+  }
+  function renderNum(done){
+    const nb = $('numbox'); nb.textContent = R.typed ? fmtN(R.typed) : ' '; nb.className = 'numbox' + (done?' done':'');
+  }
+  (function buildPad(){
+    const pad = $('pad');
+    ['1','2','3','4','5','6','7','8','9','⌫','0','OK'].forEach(k => {
+      const b = el('button', k==='OK'?'ok':k==='⌫'?'del':'', k); b.type='button'; b.dataset.k = k;
+      if (k==='⌫') b.setAttribute('aria-label','Smazat'); pad.appendChild(b);
+    });
+    pad.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b || !R || R.locked) return;
+      const k = b.dataset.k;
+      if (k==='⌫') R.typed = R.typed.slice(0,-1);
+      else if (k==='OK'){ if (R.typed) check(R.typed, b); return; }
+      else if (R.typed.length < 7) R.typed = (R.typed==='0' ? '' : R.typed) + k;
+      renderNum(false);
+    });
+  })();
+  document.addEventListener('keydown', e => {
+    if ($('vGame').hidden || !R || R.locked || !R.q[R.i].num) return;
+    if (/^[0-9]$/.test(e.key) && R.typed.length<7){ R.typed += e.key; renderNum(false); }
+    else if (e.key==='Backspace'){ R.typed = R.typed.slice(0,-1); renderNum(false); }
+    else if (e.key==='Enter' && R.typed){ check(R.typed, $('numbox')); }
+  });
+  $('opts').addEventListener('click', e => { const b = e.target.closest('.opt'); if (b && R && !R.locked){ if (b.classList.contains('bad')) return; check(b.dataset.v, b); } });
+
+  function check(v, btn){
+    const it = R.q[R.i], st = S.stat[it.t] || {ok:0,bad:0};
+    const right = it.num ? String(+v)===it.ans : v===it.ans;
+    if (right){
+      if (!it.num) btn.classList.add('good'); else renderNum(true);
+      let head;
+      if (R.tries===0){
+        st.ok++; S.stars++; R.stars++; streak++; if (streak>S.best) S.best = streak;
+        R.marks[R.i] = 'ok';
+        head = (streak>0 && streak%5===0) ? `Série ${streak} za sebou! ★` : PRAISE[rnd(PRAISE.length)] + ' ★';
+      } else head = 'Ano, teď je to správně.';
+      setFb($('fb'), head, it.why, 'good');
+      S.stat[it.t] = st; save(); renderStats();
+      R.locked = true; $('nextWrap').hidden = false; $('btnNext').focus({preventScroll:true});
+    } else {
+      if (!it.num) btn.classList.add('bad');
+      shake(btn); streak = 0; R.tries++;
+      if (R.tries===1){
+        st.bad++; S.stat[it.t] = st; save();
+        R.errors++; R.marks[R.i] = 'miss';
+        R.misses.push(it.text.length>70 ? it.text.slice(0,68)+'…' : it.text);
+        R.misses[R.misses.length-1] += ' → ' + (it.num ? fmtN(it.ans) : it.ans);
+        setFb($('fb'), 'Ještě ne.', 'Nápověda: ' + it.hint, 'hint');
+        if (it.num){ R.typed = ''; renderNum(false); }
+      } else {
+        if (it.num){
+          R.typed = it.ans; renderNum(true);
+          setFb($('fb'), 'Správně je ' + fmtN(it.ans) + '.', it.why, 'reveal');
+          R.locked = true; $('nextWrap').hidden = false;
+        } else {
+          setFb($('fb'), 'Správně je: ' + it.ans, it.why + ' Klepni na správnou odpověď.', 'reveal');
+        }
+      }
+    }
+  }
+  function next(){
+    R.i++; R.tries=0; R.locked=false;
+    if (R.i >= R.n) return finish();
+    renderGame();
+  }
+  function finish(){
+    const g = gradeOf(R.errors, R.n);
+    const d = (R.sel.length===ORDER.length ? 'všechny okruhy' : R.sel.map(t=>T[t].name).join(', ')) + (S.lvl===2?' · s výzvami':'');
+    logRound({a:APP_ID, t:Date.now(), n:R.n, e:R.errors, g:g, d:d});
+    $('rGrade').textContent = g; $('rWord').textContent = GRADE_WORD[g];
+    $('rSum').textContent = `Napoprvé správně ${R.n-R.errors} z ${R.n} · hvězdičky v tomto kole: ${R.stars}`;
+    const box = $('rMiss'); box.innerHTML = '';
+    R.misses.forEach(m => box.appendChild(el('span', null, m)));
+    $('rMissBox').hidden = R.misses.length===0;
+    $('btnAgain').onclick = () => start(R.sel);
+    $('btnBack').onclick = () => { renderSetup(); show(tab==='vLearn' ? 'vLearn' : 'vSetup'); };
+    renderBarsAll(); show('vResult'); window.scrollTo(0,0);
+  }
+  $('btnNext').onclick = next;
+  $('allTopics').onclick = () => { S.sel = ORDER.slice(); save(); renderSetup(); };
+  $('lvl').addEventListener('click', e => { const b = e.target.closest('button'); if (b){ S.lvl = +b.dataset.l; save(); renderSetup(); } });
+  $('btnStart').onclick = () => start();
+  $('btnQuit').onclick = () => { R=null; renderBarsAll(); show(tab); };
+
+  /* ---------- časová osa ---------- */
+  const EVENTS = [
+    [1306,'Vymírají Přemyslovci po meči (Václav III.)'],
+    [1348,'Karel IV. zakládá v Praze univerzitu'],
+    [1371,'Narodil se Jan Hus (asi)'],
+    [1378,'Umírá Karel IV., vládne Václav IV.'],
+    [1414,'Hus odjíždí na koncil do Kostnice'],
+    [1415,'Jan Hus upálen v Kostnici'],
+    [1419,'Pražská defenestrace, umírá Václav IV.'],
+    [1420,'Husité zakládají Tábor, vítězí u Sudoměře'],
+    [1421,'Žižka oslepl na druhé oko u hradu Rabí'],
+    [1424,'Umírá Jan Žižka'],
+    [1431,'Křižáci prchají od Domažlic'],
+    [1434,'Bitva u Lipan – husitské vojsko zaniká'],
+    [1436,'Husité přijímají Zikmunda za krále'],
+    [1437,'Umírá Zikmund, Lucemburkové vymírají po meči'],
+    [1440,'Narodil se Ladislav Pohrobek'],
+    [1457,'Umírá Ladislav Pohrobek'],
+    [1458,'Jiří z Poděbrad zvolen českým králem']
+  ];
+  const OSA_N = 5, OSA_K = 5;
+  let O = null;
+  function renderOsaSetup(){ $('lvlOsa').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.l===S.lvlOsa)); }
+  $('lvlOsa').addEventListener('click', e => { const b = e.target.closest('button'); if (b){ S.lvlOsa = +b.dataset.l; save(); renderOsaSetup(); } });
+  function pickEvents(){
+    const gap = S.lvlOsa===2 ? 1 : 4;
+    for (let tries=0; tries<200; tries++){
+      const pick = [];
+      shuffle(EVENTS.slice()).forEach(ev => { if (pick.length<OSA_K && pick.every(p => Math.abs(p[0]-ev[0])>=gap)) pick.push(ev); });
+      if (pick.length===OSA_K) return pick;
+    }
+    return shuffle(EVENTS.slice()).slice(0,OSA_K);
+  }
+  function startOsa(){
+    O = { k:0, errors:0, taps:0, marks:[], stars:0, misses:[] };
+    show('vOsa'); newOsa(); window.scrollTo(0,0);
+  }
+  function newOsa(){
+    O.set = pickEvents(); O.sorted = O.set.slice().sort((a,b)=>a[0]-b[0]); O.pos = 0; O.miss = false;
+    O.left = shuffle(O.set.slice());
+    renderDots($('osaDots'), O.marks, OSA_N, O.k);
+    $('osaNextWrap').hidden = true; setFb($('osaFb'), '', '', '');
+    $('osaAsk').textContent = 'Která událost byla nejdřív?';
+    renderOsa();
+  }
+  function renderOsa(){
+    const line = $('osaLine'); line.innerHTML = '';
+    O.sorted.slice(0, O.pos).forEach(ev => {
+      const d = el('div'); d.appendChild(el('span','y', String(ev[0]))); d.appendChild(document.createTextNode(ev[1])); line.appendChild(d);
+    });
+    line.hidden = O.pos===0;
+    const box = $('osaEv'); box.innerHTML = '';
+    O.left.forEach(ev => { const b = el('button', null, ev[1]); b.type='button'; b.dataset.y = ev[0]; box.appendChild(b); });
+  }
+  $('osaEv').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b || !O || O.done) return;
+    const y = +b.dataset.y, want = O.sorted[O.pos][0], st = S.stat.osa || {ok:0,bad:0};
+    if (y===want){
+      O.left = O.left.filter(ev => ev[0]!==y); O.pos++;
+      if (!b.classList.contains('bad')) st.ok++;
+      S.stat.osa = st; save();
+      setFb($('osaFb'), '', '', '');
+      if (O.left.length===1){ O.pos++; O.left = []; }
+      if (O.left.length===0){
+        O.done = true; O.marks[O.k] = O.miss ? 'miss' : 'ok';
+        if (!O.miss){ O.stars++; S.stars++; save(); renderStats(); }
+        renderOsa(); renderDots($('osaDots'), O.marks, OSA_N, -1);
+        setFb($('osaFb'), O.miss ? 'Hotovo!' : 'Bez chyby! ★', 'Prohlédni si celou osu s letopočty.', 'good');
+        $('osaAsk').textContent = 'Celá osa:';
+        $('osaNextWrap').hidden = false; $('btnOsaNext').textContent = O.k+1>=OSA_N ? 'Ukázat známku' : 'Další osa →';
+      } else { renderOsa(); $('osaAsk').textContent = 'Která byla potom?'; }
+    } else {
+      if (b.classList.contains('bad')) return;
+      b.classList.add('bad'); shake(b); O.errors++; O.miss = true; st.bad++; S.stat.osa = st; save();
+      const evW = EVENTS.find(ev => ev[0]===y);
+      if (!O.misses.includes(evW[1])) O.misses.push(evW[1] + ' – ' + y);
+      setFb($('osaFb'), 'Tohle bylo později.', 'Hledej událost, která se stala ještě dřív.', 'hint');
+    }
+  });
+  $('btnOsaNext').onclick = () => {
+    O.done = false; O.k++;
+    if (O.k < OSA_N) return newOsa();
+    const n = OSA_N*(OSA_K-1), g = gradeOf(O.errors, n);
+    logRound({a:APP_ID, t:Date.now(), n:n, e:Math.min(O.errors,n), g:g, d:'časová osa' + (S.lvlOsa===2?' · těžší':'')});
+    $('rGrade').textContent = g; $('rWord').textContent = GRADE_WORD[g];
+    $('rSum').textContent = `Chybných klepnutí: ${O.errors} · os bez chyby: ${O.stars} z ${OSA_N}`;
+    const box = $('rMiss'); box.innerHTML = ''; O.misses.forEach(m => box.appendChild(el('span', null, m)));
+    $('rMissBox').hidden = O.misses.length===0;
+    $('btnAgain').onclick = startOsa;
+    $('btnBack').onclick = () => { renderOsaSetup(); show('vOsaSetup'); };
+    renderBarsAll(); show('vResult'); window.scrollTo(0,0);
+  };
+  $('btnOsa').onclick = startOsa;
+  $('btnOsaQuit').onclick = () => { O=null; renderBarsAll(); show('vOsaSetup'); };
+
+  armReset($('btnReset'), 'Začít znovu (smazat průběh)', () => { S = Object.assign(def(), { sel:S.sel, lvl:S.lvl, lvlOsa:S.lvlOsa }); save(); renderStats(); renderBarsAll(); renderLearn(); });
+
+  renderStats(); renderLearn(); renderSetup(); renderOsaSetup(); renderBarsAll(); show('vLearn');
+})();
+</script>
+</body>
+</html>
